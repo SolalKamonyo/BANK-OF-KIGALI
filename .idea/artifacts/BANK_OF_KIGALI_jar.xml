@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="BANK OF KIGALI:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/BANK_OF_KIGALI_jar</output-path>
+    <root id="archive" name="BANK OF KIGALI.jar">
+      <element id="module-output" name="BANK OF KIGALI" />
+    </root>
+  </artifact>
+</component>
